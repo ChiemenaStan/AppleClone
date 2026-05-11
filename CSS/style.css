@@ -1,0 +1,359 @@
+* {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+  padding: 0;
+}
+body {
+  overflow-x: hidden;
+}
+
+.nav-bar {
+  padding: 10px;
+  position: relative;
+}
+
+.nav-ul {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+}
+
+.nav-ul a {
+  font-size: 10px;
+  text-decoration: none;
+  color: rgb(68, 68, 68);
+}
+
+.nav-ul {
+  list-style-type: none;
+}
+.ul-list {
+  cursor: pointer;
+}
+.dropdown {
+  position: absolute;
+  background-color: rgb(253, 252, 252);
+  z-index: 1;
+  top: 100%;
+  left: 0;
+  width: 100vw;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: 0.3s ease;
+  backdrop-filter: blur(20px);
+}
+.dropdown-content {
+  display: flex;
+  gap: 60px;
+  padding: 40px;
+  margin-left: 20%;
+}
+.column {
+  display: flex;
+  flex-direction: column;
+}
+.column h4 {
+  font-size: 10px;
+  color: rgb(139, 139, 139);
+  margin-bottom: 12px;
+}
+.link-span {
+  font-size: 20px;
+  font-weight: 500;
+}
+.column a {
+  font-size: 11px;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+.ul-list:hover .dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.section {
+  margin-bottom: 20px;
+}
+.hero-1 {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+.hero-image {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  display: block;
+}
+.hero-1-texts {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.hero-1-texts h2 {
+  font-size: 48px;
+  font-weight: 500;
+}
+.hero-1-texts p {
+  font-size: 23px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+.btn-1 {
+  padding: 8px 20px;
+  background-color: rgb(61, 61, 252);
+  border-radius: 20px;
+  color: white;
+  font-size: 14px;
+  border: none;
+  font-weight: 500;
+}
+.btn-2 {
+  padding: 8px 20px;
+
+  border-radius: 20px;
+  color: rgb(14, 14, 255);
+  font-size: 14px;
+  border: 1px solid rgb(14, 14, 255);
+  font-weight: 500;
+}
+.air {
+  color: rgb(58, 168, 241);
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+.mega-grid {
+  padding: 10px;
+}
+.column {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+.item img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+
+.item {
+  position: relative;
+}
+
+.column-contents {
+  position: absolute;
+  top: 18%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+#first-card {
+  position: absolute;
+  top: 80%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+#first-card h5 {
+  font-size: 13px;
+  color: white;
+  font-weight: 400;
+}
+
+#first-card p {
+  color: white;
+  font-size: 15px;
+}
+.column-contents button {
+  margin-top: 10px;
+  background-color: rgb(61, 61, 252);
+  padding: 7px 10px;
+  border-radius: 15px;
+  font-size: 8px;
+  border: none;
+  color: white;
+}
+#butn-2 {
+  margin-top: 10px;
+  background-color: rgb(238, 238, 238);
+  padding: 7px 11px;
+  border-radius: 13px;
+  font-size: 8px;
+  border: 1px solid blue;
+  color: blue;
+}
+
+#watch {
+  font-size: 25px;
+  color: black;
+}
+.watch-paragraph {
+  font-size: 13px;
+}
+.watch-span {
+  font-weight: 300;
+}
+
+#butn-3 {
+  margin-top: 10px;
+  background-color: rgb(0, 0, 0);
+  padding: 7px 11px;
+  border-radius: 13px;
+  font-size: 8px;
+  border: 1px solid blue;
+  color: blue;
+}
+#third-card h5 {
+  color: white;
+  font-size: 25px;
+}
+#third-card {
+  color: white;
+  font-size: 14px;
+}
+#fourth-card h5 {
+  font-size: 25px;
+}
+#fourth-card p {
+  font-size: 14px;
+  width: 180px;
+}
+
+#butn-4 {
+  margin-top: 10px;
+  background-color: rgb(238, 238, 238);
+  padding: 7px 11px;
+  border-radius: 13px;
+  font-size: 8px;
+  border: 1px solid blue;
+  color: blue;
+}
+#fifth-card h5 {
+  font-size: 25px;
+}
+#fifth-card p {
+  font-size: 14px;
+  width: 180px;
+}
+#sixth-card h5 {
+  font-size: 25px;
+}
+#sixth-card p {
+  font-size: 14px;
+}
+
+#butn-6 {
+  margin-top: 10px;
+  background-color: rgb(238, 238, 238);
+  padding: 7px 11px;
+  border-radius: 13px;
+  font-size: 8px;
+  border: 1px solid blue;
+  color: blue;
+}
+.sliders {
+  background-color: rgb(247, 247, 247);
+  width: 100%;
+  height: 500px;
+  margin-bottom: 80px;
+  overflow: hidden;
+}
+
+.sliders h3 {
+  text-align: center;
+  font-size: 40px;
+  font-weight: 600;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.45s ease;
+}
+
+.image-slides {
+  min-width: 100%;
+  height: 500px;
+}
+
+.image-slides img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: zoom 6s ease-in-out infinite alternate;
+}
+@keyframes zoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.05);
+  }
+}
+footer {
+  background-color: rgb(247, 247, 247);
+  color: gray;
+}
+
+.footer-writeup {
+  padding: 20px 280px;
+}
+
+.writeup h3 {
+  font-size: 8px;
+  margin-bottom: 10px;
+}
+
+.last-footer {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+}
+
+.last-footer h2 {
+  font-size: 10px;
+}
+.links {
+  display: flex;
+  flex-direction: column;
+}
+.links a {
+  font-size: 10px;
+  text-decoration: none;
+  margin-top: 5px;
+}
+
+.last-sentence h5 {
+  font-size: 10px;
+}
+.retailer {
+  margin-bottom: 40px;
+  margin-top: 40px;
+}
+#entertainment {
+  margin-top: -150px;
+}
+
+#healthcare {
+  margin-top: -170px;
+}
+
+#government {
+  margin-top: -80px;
+}
+
+#education {
+  margin-top: 20px;
+}
+
+#about-apple {
+  margin-top: 20px;
+}
